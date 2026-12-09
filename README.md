@@ -1,4 +1,5 @@
 # Function Approximation Using Shallow Neural Networks
+# Live Deployment Link: https://shallow-nn-approx.streamlit.app/
 
 A one-hidden-layer network learns y = sin(x) on [-2π, 2π]. The project looks at how the number of hidden neurons and the activation function change the fit, and shows how the final curve is just a weighted sum of simple per-neuron shapes.
 
